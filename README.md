@@ -35,18 +35,18 @@
 ### Option 2: Claude Code (Direct from GitHub)
 Inside Claude Code (or terminal):
 ```bash
-claude plugin marketplace add YOUR_USERNAME/journal-lens
+claude plugin marketplace add Triplen449/journal-lens
 claude plugin install journal-lens@journal-lens-marketplace
 ```
 Or test directly from a cloned repository:
 ```bash
-git clone https://github.com/YOUR_USERNAME/journal-lens.git
+git clone https://github.com/Triplen449/journal-lens.git
 claude --plugin-dir ./journal-lens/plugins/journal-lens
 ```
 
 ### Option 3: Universal Agent Skills CLI
 ```bash
-npx skills add YOUR_USERNAME/journal-lens
+npx skills add Triplen449/journal-lens
 ```
 
 ---
