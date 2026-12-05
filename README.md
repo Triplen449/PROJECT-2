@@ -2,7 +2,6 @@
 
 **Open-Access Claude AI Plugin for Academic Journal Analysis, User-Language Translation, and Structured Conclusion Synthesis.**
 
-> *Plugin open-source untuk Claude AI (Claude.ai, Claude Desktop / Cowork, dan Claude Code) yang membantu menganalisis jurnal ilmiah, menerjemahkan ke dalam bahasa yang digunakan oleh pengguna secara akurat, serta menyusun kesimpulan yang terstruktur.*
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Claude Plugin](https://img.shields.io/badge/Claude-Plugin%20%26%20Skills-blueviolet)](plugins/journal-lens/.claude-plugin/plugin.json)
@@ -11,13 +10,13 @@
 
 ## Features / Fitur Utama
 
-1. **Deep Journal Analysis (`Analisis Jurnal`)**
+1. **Deep Journal Analysis**
    - Extracts bibliographic metadata, research gaps, study design (RCT, observational, qualitative, benchmark, systematic review), sample/dataset details, and quantitative/qualitative results.
    - Evaluates methodological rigor, limitations, and potential biases without fabricating missing numbers.
-2. **Automatic User-Language Translation (`Terjemahan Otomatis sesuai Bahasa Pengguna`)**
+2. **Automatic User-Language Translation**
    - Automatically detects the language of your prompt (Indonesian, English, Japanese, Arabic, Malay, etc.) or follows an explicit language request.
    - Preserves academic terminology (e.g., *pembelajaran terawasi (supervised learning)*), mathematical equations, citations, DOIs, and statistical metrics intact.
-3. **Structured Conclusion & Synthesis (`Kesimpulan & Sintesis`)**
+3. **Structured Conclusion & Synthesis**
    - Generates an executive summary (TL;DR), direct answers to the paper's research questions, practical/academic implications, and open future research directions.
    - Supports multi-paper comparison matrices via `/journal-lens:compare`.
 
