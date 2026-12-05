@@ -22,7 +22,7 @@
 
 ---
 
-## Installation / Cara Pemasangan
+## Installation
 
 ### Option 1: Claude.ai / Claude Desktop / Claude Cowork (ZIP / `.plugin` Upload)
 1. Download `journal-lens.zip` (or `journal-lens-v1.0.0.plugin`) from the **GitHub Releases** page — or build it locally with:
